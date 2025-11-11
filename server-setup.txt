@@ -1,0 +1,51 @@
+Admin chat
+
+League info
+League announcements
+League transactions
+League rules
+
+
+League chat
+Gm chat 
+Free agent chat
+
+Combines chat
+Combines screenshot
+Combine stats 
+
+Team chat
+Team voice memo 
+
+
+Stat history 
+
+
+Award history
+
+commissioner - all rights
+
+Deputy Commissioner - all rights
+
+admin - rights into everything except team chats and committee chat 
+
+Board Member - committee role access to league chat and committee chat 
+
+GM - gm chat and team chats rights , combine rights, league chat rights
+
+team roles we havent confirmed the teams yet, but 12 teams 
+
+Id just call them team 1 team 2 etc 
+
+Each individual access to team chat and league chat
+
+Free agent - access to combine chat
+
+
+UPA Member - access to league chat off rip regardless of free agent or player and ability to post gifs
+
+
+Nobody but deputy commissioner and me should be able to post gifs 
+
+
+UPA Staff role - all rights (this will be for ev you etc.)

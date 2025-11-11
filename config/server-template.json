@@ -1,0 +1,3327 @@
+{
+  "roles": [
+    {
+      "name": "Commissioner",
+      "color": "#FF0000",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "Administrator"
+      ],
+      "position": 10
+    },
+    {
+      "name": "Deputy Commissioner",
+      "color": "#FF6600",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "Administrator"
+      ],
+      "position": 9
+    },
+    {
+      "name": "Admin",
+      "color": "#FFAA00",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "ManageChannels",
+        "ManageMessages",
+        "ManageRoles",
+        "KickMembers",
+        "BanMembers",
+        "ViewAuditLog"
+      ],
+      "position": 8
+    },
+    {
+      "name": "UPA Staff",
+      "color": "#00AAFF",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "Administrator"
+      ],
+      "position": 7
+    },
+    {
+      "name": "Board Member",
+      "color": "#9900FF",
+      "hoist": true,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 6
+    },
+    {
+      "name": "GM",
+      "color": "#00FF00",
+      "hoist": true,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 5
+    },
+    {
+      "name": "UPA Member",
+      "color": "#0099FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory",
+        "AttachFiles"
+      ],
+      "position": 4
+    },
+    {
+      "name": "Free Agent",
+      "color": "#FFFF00",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 3
+    },
+    {
+      "name": "Team 1",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 2",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 3",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 4",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 5",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 6",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 7",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 8",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 9",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 10",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 11",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    },
+    {
+      "name": "Team 12",
+      "color": "#FF00FF",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "ViewChannel",
+        "SendMessages",
+        "ReadMessageHistory"
+      ],
+      "position": 2
+    }
+  ],
+  "categories": [
+    {
+      "name": "📋 League Info",
+      "channels": [
+        {
+          "name": "league-announcements",
+          "type": "announcement",
+          "topic": "Official league announcements",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Board Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 1",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 2",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 3",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 4",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 5",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 6",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 7",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 8",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 9",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 10",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 11",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 12",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "league-transactions",
+          "type": "text",
+          "topic": "League transactions and trades",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Board Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 1",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 2",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 3",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 4",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 5",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 6",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 7",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 8",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 9",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 10",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 11",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 12",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "league-rules",
+          "type": "text",
+          "topic": "League rules and guidelines",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Board Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 1",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 2",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 3",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 4",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 5",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 6",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 7",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 8",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 9",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 10",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 11",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "Team 12",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "🎯 Combines",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "combines-chat",
+          "type": "text",
+          "topic": "Combine discussion",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "combines-screenshot",
+          "type": "text",
+          "topic": "Combine screenshots",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "combine-stats",
+          "type": "text",
+          "topic": "Combine statistics",
+          "permissions": [
+            {
+              "roleName": "Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Deputy Commissioner",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages",
+                  "AttachFiles"
+                ]
+              }
+            },
+            {
+              "roleName": "Admin",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Staff",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ManageMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "GM",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages"
+                ]
+              }
+            },
+            {
+              "roleName": "Free Agent",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "SendMessages",
+                  "ReadMessageHistory"
+                ]
+              }
+            },
+            {
+              "roleName": "UPA Member",
+              "permissions": {
+                "allow": [
+                  "ViewChannel",
+                  "ReadMessageHistory"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 1",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-1-chat",
+          "type": "text",
+          "topic": "Team 1 discussion"
+        },
+        {
+          "name": "team-1-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 2",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-2-chat",
+          "type": "text",
+          "topic": "Team 2 discussion"
+        },
+        {
+          "name": "team-2-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 3",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-3-chat",
+          "type": "text",
+          "topic": "Team 3 discussion"
+        },
+        {
+          "name": "team-3-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 4",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-4-chat",
+          "type": "text",
+          "topic": "Team 4 discussion"
+        },
+        {
+          "name": "team-4-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 5",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-5-chat",
+          "type": "text",
+          "topic": "Team 5 discussion"
+        },
+        {
+          "name": "team-5-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 6",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-6-chat",
+          "type": "text",
+          "topic": "Team 6 discussion"
+        },
+        {
+          "name": "team-6-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 7",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-7-chat",
+          "type": "text",
+          "topic": "Team 7 discussion"
+        },
+        {
+          "name": "team-7-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 8",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-8-chat",
+          "type": "text",
+          "topic": "Team 8 discussion"
+        },
+        {
+          "name": "team-8-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 9",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-9-chat",
+          "type": "text",
+          "topic": "Team 9 discussion"
+        },
+        {
+          "name": "team-9-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 10",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-10-chat",
+          "type": "text",
+          "topic": "Team 10 discussion"
+        },
+        {
+          "name": "team-10-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 11",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-11-chat",
+          "type": "text",
+          "topic": "Team 11 discussion"
+        },
+        {
+          "name": "team-11-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    },
+    {
+      "name": "🏀 Team 12",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ],
+      "channels": [
+        {
+          "name": "team-12-chat",
+          "type": "text",
+          "topic": "Team 12 discussion"
+        },
+        {
+          "name": "team-12-voice-memo",
+          "type": "voice",
+          "userLimit": 10
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "name": "admin-chat",
+      "type": "text",
+      "topic": "Admin discussion",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Board Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "league-chat",
+      "type": "text",
+      "topic": "General league discussion",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Board Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "gm-chat",
+      "type": "text",
+      "topic": "GM discussion",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Board Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "free-agent-chat",
+      "type": "text",
+      "topic": "Free agent discussion",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "deny": [
+              "ViewChannel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "stat-history",
+      "type": "text",
+      "topic": "Historical statistics",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Board Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "award-history",
+      "type": "text",
+      "topic": "Award history",
+      "permissions": [
+        {
+          "roleName": "Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Deputy Commissioner",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages",
+              "AttachFiles"
+            ]
+          }
+        },
+        {
+          "roleName": "Admin",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Staff",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ManageMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "Board Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages"
+            ]
+          }
+        },
+        {
+          "roleName": "GM",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "SendMessages",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "UPA Member",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Free Agent",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 1",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 2",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 3",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 4",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 5",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 6",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 7",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 8",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 9",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 10",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 11",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        },
+        {
+          "roleName": "Team 12",
+          "permissions": {
+            "allow": [
+              "ViewChannel",
+              "ReadMessageHistory"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
